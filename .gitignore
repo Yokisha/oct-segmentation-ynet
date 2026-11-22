@@ -1,15 +1,36 @@
+
+# Python cache
+__pycache__/
+*.py[codz]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
 .venv/
 venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
+env/
+ENV/
+
+# IDEs and editors
 .idea/
+.vscode/
 .DS_Store
+
+# Environment variables and credentials
 .env
+.envrc
+.pypirc
+
+# Model weights and files
 *.pth
 *.pt
 *.h5
 *.ckpt
+*.keras
+*.tflite
+*.onnx
+
+# Dataset files
 *.zip
 preprocessing/Dataset/
 preprocessing/Dataset_resized/
@@ -19,13 +40,28 @@ preprocessing/augmented_images/
 preprocessing/augmented_masks/
 augmented_images/
 augmented_masks/
+
+# Training artifacts and logs
 artifacts/
-# Model files
-*.keras
-*.tflite
-*.onnx
 logs/
 wandb/
 tensorboard/
 *.tmp
 *.log
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+target/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Miscellaneous
+tempCodeRunnerFile.py
+.ruff_cache/
+.streamlit/secrets.toml
