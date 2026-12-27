@@ -1,14 +1,14 @@
 # OCT Retinal Segmentation: U-Net, U-Net++ and Y-Net
 
-Segmentation of diabetic macular edema (DME) and intraretinal fluid (IRF) regions in OCT B-scans with U-Net, U-Net++ and a dual-decoder Y-Net. This repository contains the preprocessing scripts, the training and evaluation notebooks and the shared training code.
+My final-year project, done with a team. We trained three networks to mark two signs of eye disease in OCT scans of the retina: diabetic macular edema (DME) and intraretinal fluid (IRF). This repo has the preprocessing scripts and the training and evaluation notebooks.
 
 ## Paper
 
 Pyakurel, D., Poudel, Y., Prasai, S., Acharya, S., Shrestha, T., & Rauniyar, A. K. (2026). Comparative Study On Optical Coherence Tomography (OCT) Retinal Disease Segmentation. Journal of Hillside College of Engineering, 1(1), 115-133. https://doi.org/10.3126/jhce.v1i1.100223
 
-## My contribution
+## What I did
 
-Second author. I proposed the idea, designed the dual-decoder Y-Net variant, wrote most of the code and did the segmentation annotation, with friends helping on part of the CVAT annotation.
+I am the second author. I proposed the idea, designed the dual-decoder Y-Net variant, wrote most of the code and did the segmentation annotation, with friends helping on part of the CVAT annotation.
 
 ## Dataset
 
@@ -75,7 +75,7 @@ Output of `EVALUATE-ALL-MODELS.ipynb` in this repository (single run per model):
 =================================================================
 ```
 
-The numbers produced by this repository's pipeline differ from the paper's Table 1, and the ranking of the models differs. They come from different preprocessing, split and checkpoints and should not be read as a reproduction of the paper.
+These numbers are different from Table 1 in the paper, and so is the ranking: Y-Net was best in the paper, U-Net++ is best here. The preprocessing, split and checkpoints are not the same, so this is not a reproduction of the paper.
 
 ## Setup
 
@@ -87,11 +87,11 @@ The dataset and trained weights are not included. Download the images, annotate 
 
 ## Weights
 
-Checkpoints are not stored in Git. They are hosted at WEIGHTS_URL in two folders: `backend/` holds the `best_*_production.pth` files loaded by the web interface, and `training/` holds the `best_*_production_ema.pth` files from the training folder. The two sets contain different trained weights.
+The trained weights are not in this repo. There are two different sets: `best_*_production.pth`, used by the web interface, and `best_*_production_ema.pth`, from training.
 
 ## Related
 
-The web interface that serves these models is in the `medscan-ai-interface` repository.
+The web page for these models is in [medscan-ai-interface](https://github.com/Yokisha/medscan-ai-interface).
 
 ## License
 
